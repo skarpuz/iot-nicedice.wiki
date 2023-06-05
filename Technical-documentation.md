@@ -13,7 +13,8 @@ With the press on a physical button, connected to a Wemos, a webserver is called
 
 
 
-![NiceDiceCollage](uploads/b7dd8ad28a1aba5d0b61625988cc5cf8/NiceDiceCollage.PNG)
+<img width="408" alt="NiceDiceCollage" src="https://github.com/skarpuz/iot-nicedice/assets/135101515/f0eef5c0-c583-422d-8fc9-d21948819715">
+
 
 
 ## Architecture
